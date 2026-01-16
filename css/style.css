@@ -1,0 +1,527 @@
+/* CV CSS */
+
+
+
+html {
+    height: 100%;
+    font-size: 62.5%;
+}
+
+.btn {
+    padding: 20px 0;
+    border-radius: 5px;
+    font-size: 1.8rem;
+    text-align: center;
+    cursor: pointer;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+
+body { 
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    /* background-color: #ccc; */
+    line-height: 1.4;
+}
+
+/* Form register */
+
+:root {
+    --form-width: 1100px;
+    --form-height: 700px;
+    --form-border: 20px;
+}
+
+.container {
+    display: flex; 
+    align-items: center; 
+    height: 100vh;
+    background-color: #625e74;
+}
+
+.wrapper {
+    min-width: var(--form-width);
+    min-height: var(--form-height);
+    margin: 0 auto;
+    background-color: #2c2638;
+    border-radius: 10px;
+    border: var(--form-border) solid #2c2638;
+    box-shadow: 30px 20px 50px rgba(0,0,0,0.6);
+
+}
+
+
+
+.wrapper-box {
+    display: flex;
+    border-radius: 10px;
+}
+/* 
+.box1 {
+    
+} */
+
+.backBtn {
+    margin: 15px 10px;
+    background-color: rgba(180, 178, 189, 0.3);
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: none;
+    color: #fbfbfb;
+    float: right;
+    font-size: 1.5rem;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.img-box-1 {
+    min-width: calc(var(--form-width)/2 - var(--form-border));
+    /* height: calc(var(--form-height) - var(--form-border) * 2); */
+    height: 100%;
+    background-image: url(https://antimatter.vn/wp-content/uploads/2022/05/hinh-nen-bau-troi-mau-hong-tim-co-trang.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+}
+
+.box2 {
+    /* max-width: calc(var(--form-width) / 2 + var(--form-border)); */
+    min-height: calc(var(--form-height) - var(--form-border) * 2);
+    padding: 0 30px 0 60px;
+}
+
+.title-form {
+    font-size: 4.8rem;
+    padding: 50px 0 10px 0;
+    color: #fbfbfe;
+}
+
+.subtitle {
+    color: #908f9b;
+    margin-bottom: 40px;
+    font-size: 2rem;
+}
+
+.subtitle a {
+    color: #948cb0;
+}
+
+.register-form {
+    width: 100%;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.register-form:focus-within input:not([type="checkbox"]) {
+    outline: 1px solid rgba(180, 178, 189, 0.3);
+}
+
+.fullname-input {
+    display: flex;
+    justify-content: space-between;
+}
+
+.register-form input:first-of-type {
+    margin-right: 10px;
+}
+
+.register-form input {
+    padding: 20px 15px;
+    background-color: #3c364c;
+    color: #e7e5ec;
+    border-radius: 6px;
+    border: none;
+    margin: 10px 0;
+    font-size: 2rem;
+}
+
+.register-form input::placeholder {
+    color: #6a667a;
+
+}
+
+.register-form input:invalid {
+    border: 1px solid red;
+}
+
+.register-form input[type=email] {
+    width: 100%;
+}
+
+.register-form input[type=password] {
+    width: 100%;
+}
+
+.passwordForm {
+    position: relative;
+    
+}
+
+.visiblePasswordIcon {
+    font-size: 3rem;
+    color: #767185;
+    cursor: pointer;
+    position: absolute;
+    right: 15px; 
+    top: 50%; 
+    transform: translateY(-50%);
+}
+
+.agreeCondition {
+    padding: 5px 0;
+    margin-left: 5px;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+}
+
+.agreeCondition label {
+    color: #fbfbfb;
+}
+
+.agreeCondition label a {
+    color: #948cb0;
+}
+
+.register-form input:focus {
+    border: #6c6484;
+    outline: 3px solid #6c6484;
+}
+
+.register-form input[type="checkbox"] {
+    transform: scale(1.7);
+    display: inline-block;
+}
+
+.register-form input[type="checkbox"]:hover {
+    cursor: pointer;
+}
+
+.register-form input[type="checkbox"]:focus {
+    border: none;
+    outline: none;
+    
+}
+
+.register-form input[type="checkbox"]:checked {
+    accent-color: white;
+}
+
+.btn.registerBtn {
+    background-color: #6d54b5;
+    color: #fbfbfb;
+    width: 100%;
+}
+
+.btn.registerBtn:active {
+    border: 2px solid #755eb9;
+}
+
+.btn:active {
+    border: 2px solid #ffffffb2;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+.divider {
+    display: flex;
+    align-items: center; 
+    text-align: center;
+    color: #ccc;
+    margin: 20px 0;
+    font-size: 1.3rem;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #ccc;
+}
+
+.divider:not(:empty)::before {
+    margin-right: 0.75em
+}
+
+.divider:not(:empty)::after {
+    margin-left: 0.75em
+}
+
+.social-sign-in {
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 60px;
+}
+
+.socialBtn {
+    border: 1px solid #948ea0;
+    padding: 15px 90px;
+    color: #fbfbfb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+
+}
+
+.socialBtn:hover {
+    opacity: 0.8;
+}
+
+.social-icon {
+    margin-right: 5px;
+}
+
+
+/* MENU CSS */
+.navigation {
+    height: 60px;
+    width: 100%;
+    background-color: #2c2638;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+}
+
+.menu li {
+    height: 60px;
+    cursor: pointer;
+    position: relative;
+}
+
+.menu li:hover {
+    background-color: #908f9b;
+}
+
+.menu li a {
+    text-decoration: none;
+    font-size: 1.8rem;
+    line-height: 60px;
+    padding: 0 20px;
+    color: white;
+}
+
+.menu li a::before {
+    content: "\25B6";
+    margin-right: 5px;
+}
+
+.menu li.active {
+    background-color: #fff;
+}
+
+.menu li.active a {
+    color: black;
+}
+
+.menu li:active {
+    background-color: #6c6484;
+}
+
+.separate::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 0;
+    width: 1px;
+    height: 26px;
+    background-color: #fff;
+}
+
+
+/* PRICING TABLE CSS */
+.main-title {
+    margin-top: 60px;
+    text-align: center;
+
+}
+
+.main-title h1{
+    font-size: 4rem;
+    color: #2a2e4d;
+}
+
+.main-title h2{
+    font-size: 2.5rem;
+    color: #535976;
+    font-weight: 500;
+}
+
+
+.BoxContainer {
+    display: flex;
+    margin: 0 10px;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.pricing-card {
+    max-width: 430px;
+    border: 2px solid #dbdee6;
+    padding: 40px;
+    border-radius: 45px;
+    margin: 0 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease
+}
+.pricing-card:hover {
+    border: 2px solid #c993ff;
+    outline: 1px solid #860dff;
+    box-shadow: 0 0 20px #dbc9ff;
+    transform: translateY(-15px);
+    cursor: pointer;
+}
+
+.pricing-card p {
+    font-size: 2rem;
+    
+}
+
+.mainheadofcard {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.subheadofcard {
+    margin-top: 20px;
+}
+
+.mainheadofcard h2 {
+    font-size: 3rem;
+}
+
+.mainheadofcard p {
+    position: absolute;
+    top: 8px;
+    left: 50px;
+    font-size: 1.2rem;
+    margin-left: 20px;
+    background-color: #ecd9ff;
+    padding: 0 13px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    color: #321961;
+    font-weight: 700;
+    line-height: 2.6;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.main-price {
+    font-size: 4.5rem;
+    color: #2a2e4d;
+    margin: 25px 0;
+}
+
+.btnBuy {
+    margin: 25px 0;
+    width: 100%;
+    border-radius: 30px;
+    background-color: #0be58a;
+    border: none;
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 600;
+    
+}
+
+.btnBuy:hover {
+    background-color: #860dff;
+}
+
+.btnBuy:active {
+    border: none;
+    outline: 2px solid rgba(0,0,0,0.6);
+}
+
+.list-benefit {
+    list-style: none;
+    padding: 0;
+}
+
+.list-benefit .item-benefit:first-child {
+    font-weight: 500;
+}
+
+.item-benefit {
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+    cursor: default;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.item-benefit i {
+    font-size: 1.8rem;
+    color: #2ec687;
+}
+
+.item-benefit p {
+    margin-left: 8px;
+}
+
+
+/* Blog CSS */
+.blog {
+    max-width: 70%;
+    margin: 0 auto;
+    padding: 20px 20px;
+    background-color: rgba(231, 231, 231, 0.5);
+}
+
+.blog::selection {
+    background-color: #0be58a;
+}
+
+.blog h1,h2 {
+    font-size: 4rem;
+}
+
+.blog .main-image {
+    background-image: url(https://tim.blog/wp-content/uploads/2015/08/naval-ravikant-on-the-tim-ferriss-show.jpg);
+    width: 100%;
+    height: 700px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.blog p {
+    font-size: 2.5rem;
+    margin: 20px 0;
+}
+
+.blog > p::first-line {
+    color: rgb(255, 0, 0);
+}
+
+
+.para::first-letter {
+    font-size: 6rem;
+    font-weight: bold;
+    float: left;
+    line-height: 1;
+    margin-right: 0.2em;
+    font-family: "Georgia", serif;
+}
+
+.list {
+    padding-left: 80px;
+}
+
+.list .item {
+    font-size: 2rem;
+    margin: 10px 0;
+}
+
+
+
+
+
+
